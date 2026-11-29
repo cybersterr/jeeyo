@@ -7,7 +7,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=62485f13041614bc3478fcb12821f75fa191ba2170b51d8acfb8b3b34672f10f",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=60e5a5a31f7b8cb9ac7699fc94262f64381b0e899d7afaf58654e31ba63f29c5",
     "expire_time": null
   },
   {
@@ -18,7 +18,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=07e8bb9d6fdca2f0a93913358c6ac93ff76d01af6068013cb5dc38af162a2c55",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=7eb901230c99ec4103c31f6a909df18e5453b5585e2b8ed80c60fd1d5cd70192",
     "expire_time": null
   },
   {
@@ -29,7 +29,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=efbec8a37e3cb5fc77424edca7d5ca48a141440c8cf5b9d76ea74bce9c13ba2e",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=3b011af3041242ca5f88e757943ec0cfb3b3f6a742e3aa064f8bbca0cd62d6d8",
     "expire_time": null
   },
   {
@@ -40,7 +40,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=9a0b65b6e5dafd662ab01a82103a069789a108005bd14d42ea8b6ed38cae519a",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=0c6e2c4d672d9ff510412855b237e6f2494ec9a48d2dfb5f0bed2a12a3df40e1",
     "expire_time": null
   },
   {
@@ -95,7 +95,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTalkies.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=f52e6bd932d04a7228c8bf45768d5a17f016d79bab16e00fbf2e3806444bac40",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=df07589e57ffa0d1bc47683c6ece3b044f1a8a7e8d341b4cd85c07746820d936",
     "expire_time": null
   },
   {
@@ -106,7 +106,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTalkiesHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=36689ef8449dbf469ea6294ccf553220c013bc5628445f7119d379bcfc7e702e",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=0b105aae74641980179f5d45fcb8f48d87099acccd8615ec4034424cf66fbf41",
     "expire_time": null
   },
   {
@@ -117,7 +117,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890919~exp=1795912519~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=8a931ab0f99727fca351ccfc8a169eef1005835427202d9d4cb0f7b8bc5d4736",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=4703f70a63940ce58abec3aa2f548518a5dbd6411b4e38fee18b281deaa6c638",
     "expire_time": null
   },
   {
@@ -128,7 +128,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=205f6deb1264576f83bc193b867e6a356e3e944bc71370f1c8cbaef3abb80d59",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=e6597391a124134c2cc6023aaa39cccc0652b1d8e94fffef8acd86d52cbc41b2",
     "expire_time": null
   },
   {
@@ -139,7 +139,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=e08be82c4bd6afb58d6c0d3f918f862592966129120745a1dbe10ab531d026be",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=fcf03dc05291f47fbf6581cecbc4630c0623d760fb4859a132f5afa361411826",
     "expire_time": null
   },
   {
@@ -150,7 +150,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=e7e5e895a451206a3063ac5c5e0f4b645ee4325ae1f5750cdcfc0624721dc650",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=85f2a7ffd12db18ab6ae2abe615b035a1fe4728c2e3781b2ee5a4a5abf9df15a",
     "expire_time": null
   },
   {
@@ -172,7 +172,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=9f78e392355e2cdb8230e482c732751b62a5bdb30496234edfea47d49ad769d3",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=4d33d48f401c9949460a7bb9a212fb907ae0282d15e0285cd55a6fd5225f784b",
     "expire_time": null
   },
   {
@@ -183,7 +183,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinema.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=0f63e758cae0481b2815af206cfc3f758aadbb78b0d88a17dd050e4012ee760c",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=7eeda2d66f512437078f8619123bf2aa171eb6e66f9af7703e48eff2fa3c65d4",
     "expire_time": null
   },
   {
@@ -205,7 +205,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTVHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTVHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=b606369b08b71c5faa91bd5b8498d662fed84c07fb263b12964be59ff2e8ec4b",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=32ae06f46f4a993f34938cb5fec15c89c82e6e356083de31d2ab4d19dc073fc9",
     "expire_time": null
   },
   {
@@ -216,7 +216,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTV.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTV_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=e58c5fca0bc0659546d8a1cad20cd0f33fc00a67971e05b75743d5717a3817ef",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=32a02335ad7e032d56d7c899ff5e5e7ca7c42fa00866e83274410b6f6eccb273",
     "expire_time": null
   },
   {
@@ -293,7 +293,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPicturesHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=f1c7c1fd4e64b1fa8381b0b7bbc1f9ddba8e4f32a46545a5c6416061cef6f417",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=c0c46b81592f45af52156a752c9a975eac9d280207e31c5ce5ff35d9d362066b",
     "expire_time": null
   },
   {
@@ -304,7 +304,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPictures.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=da071049d08c31f2f828bb8283ceb3f60669ec9c2e6ca8bd2e4280536ba52b43",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=51cd4f29ce4fa3952f5c9b69a0fcf910667fc38003fbf86784db42dd6046b3bc",
     "expire_time": null
   },
   {
@@ -568,7 +568,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Star_Jalsha.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=1cd6c7188460a59370e31177df0391fdf83272c7dda13139064efa06e284b9e8",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=9f8dfa738e12fdaf20412408193a60af1599a649dd6f5019d6412b1b0b341db1",
     "expire_time": null
   },
   {
@@ -579,7 +579,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=60990c950dae3bf8f6407028e8c5da57f3ae371001c0dd9b1caa21afa9995538",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=c9c76e69f660e6f649c6ded20d0c2bbf6c1c25b16cc809e6216339f2970401a4",
     "expire_time": null
   },
   {
@@ -590,7 +590,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=8146569d8e90840a1495685f0a469d782815cdcf188d7c295e402a468beb93a7",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=0f31dcef65c4efb4586bc756f3eea418734e146f95bb986b36ed2d27d87bc83a",
     "expire_time": null
   },
   {
@@ -601,7 +601,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=3de23718ad74c7220da8f4a4fefb6c56e447b93f50a10ce8c2f9b94bf635f324",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=9160dd296a6c1d4adf587e205b8d6f2ff4861e27cce4dd353c02b55a9194b910",
     "expire_time": null
   },
   {
@@ -612,7 +612,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=23b0ee059d52b376c6d8e1ae086a9efc6114af0131da3604cfa529b3fff6310d",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=cc3fab0253d07fbcd7c3492f6e049555e59fd0822ca0d0feeb7038f21a99035f",
     "expire_time": null
   },
   {
@@ -634,7 +634,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Vijay.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=35908fdb065d39190625f3649bba5c3d5f1852096b92cd6d67b9b6301428d1b9",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=ecdb917fbe2099f36e2022258af45522b3d9d8c1a5acec1cd140322dcc95c0c6",
     "expire_time": null
   },
   {
@@ -656,7 +656,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=2103a9f710980b7fa5e7211527e1e1878d5e93d4926bcc5997ad9bab27baae0d",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=0e42d24a3e0982a6f37a527f78502e68c962ab4ff13d39b7af342e5faf7fbb2e",
     "expire_time": null
   },
   {
@@ -821,7 +821,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinemalu.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=de9d316eae3db766e6920fa76a45fad086c41e1aa665567a53e6c285faba30dc",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=59605132a42a251077744515f2e41dea48128ebdd3dd059db02bebb77ab8f3a6",
     "expire_time": null
   },
   {
@@ -832,7 +832,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeYuva.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeYuva_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=a549417a9d4c1fe580cbc89e66d9f72bdfe166752b553fb2d118091b73dbaf36",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=bc0295311ae3a635d4ff1e52ca0b9a3f8e83230e716fe6b974d38920ec7251a5",
     "expire_time": null
   },
   {
@@ -843,7 +843,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=3d97d0a64dc882ea05f91eb483431fc6b1517887d88db9353b661e6feabc301c",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=083b5b2963a2899273193494e88eeeb72c11bd6c3d985007b645b3191809c430",
     "expire_time": null
   },
   {
@@ -953,7 +953,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=af89b0bcebe96b52f289879a41a21974bfb1a6d81f6e5b5dd300f46127a00bd7",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=50f4f1b7d487af0d668cd198d1d7335585d5804562220a54bd0ce05f2dc6876a",
     "expire_time": null
   },
   {
@@ -964,7 +964,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathi.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathi_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=4db21446bf6c4b6d0411df8be2e9e8e86d094329a62c59a7693bcf8f0c4aba77",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=38576b8f5ef5ae08505c0af0ef0ca52a785389cc5f17622b97fd566af5960cac",
     "expire_time": null
   },
   {
@@ -975,7 +975,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathiHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathiHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=9e68fd3c042edd6aab02a1b6294aef09adffbb8429d13c53212631febb876985",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=59e4b66d71df0465c3a6dffdcb273a9ba0fb543ec02dea7152aa77d341478212",
     "expire_time": null
   },
   {
@@ -986,7 +986,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Marathi_SD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=d2bed92ab41c04723a37f9ac987f3d7981d5d450fcba28d7297b6aa70ecbe08b",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=c78caa40876c37e8e55547beb97e5242e212f3b6b1bc2d1f5d1a412d265037c9",
     "expire_time": null
   },
   {
@@ -1063,7 +1063,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Movies.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=6fb037317a05bf63f3ecce07d99bb9d57628a5080de5c4a8298d72bc166612f3",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=9abd135e02464e81334a172e7fc4c91b9b0af2af0a478fea412f9361c1111f3a",
     "expire_time": null
   },
   {
@@ -1151,7 +1151,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndTVHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndTVHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890924~exp=1795912524~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=d498d498595c18b701c8ac3ad27d47c27cf531c76a66634eec94118c57f02be5",
+    "cookie": "__hdnea__=st=1795913141~exp=1795934741~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=703f5acd141f7622014a68d6e46e3661cf0dc8af7b597e78421794f3be906b3f",
     "expire_time": null
   },
   {
@@ -1162,7 +1162,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmol.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=c1c80f9485331dad6f287ec7bb52db9413e0f0e5df36b6ac0f8f8c7fcbadd439",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=49dec0b8412947b3cd7563961020cf9d490d44f04a0498774ecbf8a11c18eb24",
     "expire_time": null
   },
   {
@@ -1250,7 +1250,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeBollywood.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=061a550d798485cafe6b8723b05c64726d2833987bd92f953647aca88df2ba42",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=d5a7a515dea5de265db93cac8b8741691033e0e8ed7be92e2921de3c2da889fc",
     "expire_time": null
   },
   {
@@ -1261,7 +1261,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeAction.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=b33c552cd5076916e085b061cbb9a7baa78cd72dd5bf1202e3383c67cad6f050",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=547a198273cc862d1ae15483db982017108a2af36730fae17013e712a48ed3a9",
     "expire_time": null
   },
   {
@@ -2020,7 +2020,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeZing.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZing_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=4a241795b3af792269c58592900f52a77e5ea297f114cf56b9a237531fb0b965",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=11c671680715f1f50d0c128e159beeb88b6979b2a303b8b1035600d99c851f11",
     "expire_time": null
   },
   {
@@ -2350,7 +2350,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBanglaHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=f09143b32ea206f877650c3be286ff57210cef2b73d1a090fa0d064e075ad794",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=7b49f197a05e92124a2dda685ac1a5e47c62df1d67e7b1ad098e19864254e6a5",
     "expire_time": null
   },
   {
@@ -2361,7 +2361,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBangla.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBangla_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=6aa5978d45010bc4a3f9382b87864945b97714815bbb6777b7fc2cffd4ecde04",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=7459c6f90c91a90e919d807e063dc51feec75d400d90f5b7217a801266b327d7",
     "expire_time": null
   },
   {
@@ -2394,7 +2394,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTamil.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamil_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=63531203d496f6b0c4d806089f35423c9d76cbdac6fec6590c5bd886dee50fd7",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=01f2f58718913b66276c5ebee34a48387d768eb00e7a84f7bbd6ef389d5239cd",
     "expire_time": null
   },
   {
@@ -2471,7 +2471,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTelugu.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=54ea40eaf201bddd8be41e165065709b9f64701994f86a7f4a2ece0b85834dac",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=d0aa7b9fe7c257b232f97256474517ea821e736f1124d2f42ceb07ecf11572bc",
     "expire_time": null
   },
   {
@@ -2889,7 +2889,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannadaHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=fac1ca05432df852992b69dc2859fe1c0d38ba45d894234cbd0dbb840f8e5ae3",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=8f41d5b509a41d006ebee8dc88752fdf33931e71616d67e06d0d7c5ebc8b2645",
     "expire_time": null
   },
   {
@@ -2900,7 +2900,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannada.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=ef55e8ac3162a73933a13aba1b18cf28b195c26b01570e00489aa5971fcf93ef",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=3cba829567ec16093d49e6a810cd82db5a0b08b4593d795bf2e2e401696bada3",
     "expire_time": null
   },
   {
@@ -3197,7 +3197,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeSarthak.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeSarthak_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=74078324ef73dcb3bdc89f894c9e359606313fcd9caa070e853347865cf40b5a",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=32c03c9be812b3336a5829e9013c450863abb566f75126a56d731f584dfd5138",
     "expire_time": null
   },
   {
@@ -3472,7 +3472,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Movies_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=1af24327d18498aef524bae579314db179a6c47421e72e1dfc235fec4e4bf22d",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=60f1bf5592a97c628b4a089078b30748f2e2dce5490b7495aa9db67ed635fa96",
     "expire_time": null
   },
   {
@@ -5419,7 +5419,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Maa.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=7d479d8c443582c1ab5a850028aac68c045002f33c17fd65f02e1754b13548c7",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=d4aeb26b8ce79cd6a92b0163eed8cdaef528a98efa9bee94319c89e8c590447f",
     "expire_time": null
   },
   {
@@ -5430,7 +5430,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=8855857150f351a7a4d6baf76b057dcfbe30f0f2ff3f1e5eaca0330080b52856",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=1a88eaa0ff23ecb3a9e16adbf1f370c8d442d7ea264274219024526a357b3e51",
     "expire_time": null
   },
   {
@@ -5441,7 +5441,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=09a05298d72cc443937b58cc2f46c99d2345fd6d30c88d6bd7537fce5571cd75",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=cf9c3fcbe646a37b80474dcd990cb1aefe625117e81e39b50b101ee90c2cafe5",
     "expire_time": null
   },
   {
@@ -5474,7 +5474,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=b83764f8de5b72bc2835316e87307512756eaac2403c6b057d4e523b6a719d59",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=6a2f669db4594db03e361257f1a98c13aba01017b5ab92b26ca70d758a426aea",
     "expire_time": null
   },
   {
@@ -5485,7 +5485,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Music.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=1b8b8c5f755cf1606e6fafee41c54aa340a2be5fcef10cacf9f62fdf05e93f1a",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=051cb872cc3d7df574f27e90586e820d454e991cc418747a11635ce2b876df9f",
     "expire_time": null
   },
   {
@@ -5529,7 +5529,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Gold.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=b763df627a6e583f23e3699874982cfe213b830494a1bac0ce84b698de4a57e3",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=5d0df6e635fd6f0c64ae2720cde5402c52c072986cce4ea8a35aea95de9f6289",
     "expire_time": null
   },
   {
@@ -6299,7 +6299,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTeluguHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTeluguHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=be234642a60b10deb16509afd7dbce549ffb264c15dadf238e828762d7214c0f",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=7e9bde52922dac5244878324278760cdff3d10fc6361e8c9cbc9ce29f67f73fe",
     "expire_time": null
   },
   {
@@ -6310,7 +6310,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTamilHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamilHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=e7ed6e1e73ad916c9a4b5900821baeebbf5b0f3dd45995a892f1fbb2ed0c5e66",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=1e23913e05022f4dd0b43555408de78fca2103fe528af315547f53d5e4333174",
     "expire_time": null
   },
   {
@@ -6332,7 +6332,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaluHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=1ef75ba63570ce3f028ecbd9d1d15a5fe3e419ab4ed8176d8c246946aa897d34",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=30707ddd6dd0362ee9fe4bd7be209927e2a0c914be05371f33c9b0416a14a2af",
     "expire_time": null
   },
   {
@@ -7300,7 +7300,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKeralamHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKeralamHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=9ad522236f817e3ffe8dedc8e2505556847b34a61e4f5bd9a28bb338afb7c707",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=a50e2a4b31234c691eb59d8760819e9c64ef6a416730bc491721d2b7d6d7fddc",
     "expire_time": null
   },
   {
@@ -7399,7 +7399,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/AndXploreHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=18b77af57b37410ad49f32d3d268862cd536329a839f4c1b358a822b966194e1",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=d3b6ec2dd362228c8748fecc56b08be0d185209fd6e73c3f1a25557cc8a5e346",
     "expire_time": null
   },
   {
@@ -7432,7 +7432,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeClassicSD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=534e23516ecfb01f4dda47e659d14d0b6185cb278ddc65dd4afdf1876eddd12d",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=3b5e3a0922173231be319293fbee2e646247ac084d159058e98b0170ea2076d3",
     "expire_time": null
   },
   {
@@ -7641,7 +7641,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBiskope.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=8f7115eaff1fc865d6a15df971ab8c7fff133d8d8b74a818a56ebf21677feefd",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=85f0e89e410769eab37871f59b35a77b9ceb9f47ebfc66a6bf03a9b2925dae82",
     "expire_time": null
   },
   {
@@ -7652,7 +7652,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePowerHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=9a2133f541fb5dc941c7d4495a05a5b14cadd1864b04ed592060eb1e76a8f969",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=3f7d69d4e84c538c6c28b59a23a363439455789506f13a9c05636fec88a8bf58",
     "expire_time": null
   },
   {
@@ -7674,7 +7674,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePunjabi.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=c1d855387892ab11f356118463037f614720fcbb8ac48cb7b04d76170bbbbb1b",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=7c225d466f673def6843281df50ed4b95c5027f5838230933e5761d2ce8f36d7",
     "expire_time": null
   },
   {
@@ -8367,7 +8367,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/96/65/302113_1749664252703_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=4f35714a9478b1b51f94ca0f8e183b0d5899966700947ded5bd39b33200bae52",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=7feb4832377c2b8a4e9dc5e0f358763dcc0bd5aa17317c1b7647f39993f05cc6",
     "expire_time": null
   },
   {
@@ -8378,7 +8378,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/13/82/301994_1749664069587_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=67df9da588074c9a2215a8a964fbed539ea456de2c4c2ba53bf3a5445bc5d088",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=3aaf2155d5edf5e5f757e99b45630dcfe4f03323f9bfd3ad43108fb46b80c5b5",
     "expire_time": null
   },
   {
@@ -8389,7 +8389,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/98/79/302114_1749665414817_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=fb100ed60c22e3ec41ab8dfecabbda0a0d78e7a009de2e60b37b654899fad63b",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=abbf6135285813f9a66ebec2f665165c6eb1adef391914639169c1506fee81b8",
     "expire_time": null
   },
   {
@@ -8400,7 +8400,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/98/48/301989_1749664475828_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=bc8b5bef3da9e26319ed07a02a09345e55e7b7f272aaf9a2fb31c6d15d76c6a6",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=062fdd49c9a8ddcd271a7f28e373b89a8cc6498913b69911a2dec4688af574cd",
     "expire_time": null
   },
   {
@@ -8411,7 +8411,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=b9d79f810f9cc4093d5c39bdb6027d13c1b5321e8c01883bd7857e4d12e91db9",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=72cbed1c002f3ab1c51b046541ca04c8dcac55cc0b160343a615c4a771c4a378",
     "expire_time": null
   },
   {
@@ -8422,7 +8422,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/56/92/302115_1749665579801_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=14575c4f5c9ea9cc3d0bf794db4206286247c30dabbd8f6e3866e398c339fc75",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=c3b5d56f5888e46ee1d17458171104fe50fa05d1d6b5d97eb8ca442711aae82b",
     "expire_time": null
   },
   {
@@ -8433,7 +8433,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=a35d0e6cc28f9409c8efcfe67f845cee05e55bfadc5210341851c68f796e6a34",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=306a32e498b8cd237a79bccaebd63d413d5aafd0c799fa4cd4274e9d600049c2",
     "expire_time": null
   },
   {
@@ -8444,7 +8444,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/13/81/302112_1749665154709_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=7c5a70ca77f83c3e37ed3ec7842bb1175560efac4133727eae95f2486361ecf7",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=f0d29389d6c9e5531eda5bdc52b7c417a4059c04c864afc231a10973b0b54991",
     "expire_time": null
   },
   {
@@ -8455,7 +8455,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=f614a182f9be575f64a7aa091b87fccba258ce489357a594d024802056e49266",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=2e61da7880d5f804ce56af7a9c649f4a0eb4b7874c779a59f9898fc5b016dc7a",
     "expire_time": null
   },
   {
@@ -8466,7 +8466,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/11/30/302116_1749666029079_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=cd65c1dea706e5889538db56ad0c08170ff03741e3aab75b1c46710a625b7093",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=c64c9da774c1f110cc5f5d9be31af962dfb9729a5a7ce79b73cdece250d5c9c2",
     "expire_time": null
   },
   {
@@ -8477,7 +8477,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/56/36/301229_1760688472627_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=6064ca68d0be08070370226d6e8750a201f1b7b0aa13d36d739dd60a9de71420",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=ebd972e1904d14bdc541047a15a396f9b017612a34c89d5dd32f55ec7439ee13",
     "expire_time": null
   },
   {
@@ -8488,7 +8488,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/57/17/302124_1760690003311_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=f827dd6f5a8af5e28960ad9fa0de0b43b1bc5b0c4bdd758ef39ec63400607db9",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=d72019a5314f2897f09c84da97f9877ee18e4c340b0c4c3e2d70ee32688b32f1",
     "expire_time": null
   },
   {
@@ -8499,7 +8499,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=6a17d4ecfa7f17a5fcb11eb942c8abd61fd53dfc420dc73d43c47a1d6215586b",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=4d209fd43fa0869b1b3d2ddcf9ec4596cb9b78846d5fdc5e9976833133e359e3",
     "expire_time": null
   },
   {
@@ -8510,7 +8510,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/19/19/302122_1749662923298_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ac260893f8f8aab8f610373adfe21b43cad366ec71668799fcedd6b6fbb44a68",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=2dbb6c7f47b5fa87472c15d38122a76ccebf1af0f2afd7751bf2e37462c3b6a6",
     "expire_time": null
   },
   {
@@ -8521,7 +8521,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/69/73/301995_1749664384503_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=6340f17fa88909e495125d55c161b8edef07a648e6d29d403298660cad434654",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=e4c5e18666e359f9232bda81e20074d94468a504e501f0ac88d923a219f94534",
     "expire_time": null
   },
   {
@@ -8532,7 +8532,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/19/57/302123_1749663029798_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=2cbff5d5ef470a3cf747503868019cbed819eef6faec87d4c63c201d1f2ee229",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=eb8ecf4a64274158927372280065b04f7cee771f08a5eb3002fea8c7695ae418",
     "expire_time": null
   },
   {
@@ -8543,7 +8543,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/26/67/302119_1749662981095_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=498b00653bde619076fef566b91ec8f269239f4ed4e5914b9925a5339f2ffae7",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=6e4927152c6b939d49540588a3ef3476078fbcbb6d3d6015fcc96ba91768276c",
     "expire_time": null
   },
   {
@@ -8554,7 +8554,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/13/91/302118_1749663894692_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=b6d19f4c66f08e32fe5cd52dc49800ed243660436872ba16bd8f684775f0be69",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=5fb779565f677f3b2933130f6f1723d4705c745bf53b7bc1d718e990f2292571",
     "expire_time": null
   },
   {
@@ -8565,7 +8565,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/11/37/301993_1749664589518_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=3e3ecea86bd1bf136f653aca75b2189566dd3459c941fadef12e1f8403e4b247",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=25628077d80bad0aa8366c323f3f1c9fa222cedd5afc7e27695e2003820d3acf",
     "expire_time": null
   },
   {
@@ -8576,7 +8576,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/50/43/302120_1749664850896_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=3a9f84d3d1aa95fe410df8b77507512a49a0520f83b95f471a55bf89270fcb49",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=8b2bcee6eb1dc8a67b9c2bb7f9542f698934147439bf53eb0dcf10c03048369b",
     "expire_time": null
   },
   {
@@ -8587,7 +8587,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/74/92/301561_1749664725619_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=7ce3de5bf0fc7994dbe6c4b18550dc2b388dd28b0ade74efa82cb8d45510b1f7",
+    "cookie": "__hdnea__=st=1795913138~exp=1795934738~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=90119a0ecc91a5ed2172cb4c31d48f08df9660da421e451f89a0c2817f30d9ee",
     "expire_time": null
   },
   {
@@ -8598,7 +8598,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/84/67/302121_1749664974599_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=a333f1290684a6c1532e0788dd10d3ef6416f74a3c187c0511de2ffe54930e0b",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=0b355c3883172e9c7fb9084de0e9ff2e72285243291261797c7c6ea3df7028a2",
     "expire_time": null
   },
   {
@@ -8609,7 +8609,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/41/94/301562_1749665043898_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=a926c8bfb1ff6371e7525142f41a1466974866a77ad0d5ca6bce4b8da60422b7",
+    "cookie": "__hdnea__=st=1795913138~exp=1795934738~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=af985418f4d7f968082c5d444dc7ddfc5fc716fc5bcab789ac8511757588e6b3",
     "expire_time": null
   },
   {
@@ -8620,7 +8620,7 @@
     "key": null,
     "logo": "https://img.media.jio.com/tvpimages/88/40/301246_1760689454012_l_medium.jpg",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890918~exp=1795912518~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=c89c8f9b688fc58a43701374d3acde9691c61823371237330f1c49334ed3238b",
+    "cookie": "__hdnea__=st=1795913135~exp=1795934735~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=d1ab738c533ccb6651a7690f05f1f3a585f64e72fb4c881c0a9fc73edc487a82",
     "expire_time": null
   },
   {
@@ -9291,7 +9291,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeZestHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890919~exp=1795912519~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=a86b8366b01555802b0ec8ce33aee3aa1225b587e98a5d86d5f8268ed70c35b9",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=2a9b40dfee6e42db253c061ded7d8920a4fcdbdd10f35939da949b09c25897a4",
     "expire_time": null
   },
   {
@@ -10116,7 +10116,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZeeThiraiHD.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890922~exp=1795912522~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=fbc9379bf9031f0457402cfd4f3f5f71af6a988bf3e0b3a6fb3e0d8b1af27b49",
+    "cookie": "__hdnea__=st=1795913139~exp=1795934739~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=837ee0b8a152adc4fe0053221e168fd6ba1339ab9600362fa9834c1fd94291ed",
     "expire_time": null
   },
   {
@@ -11480,7 +11480,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Vijay_Super.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890920~exp=1795912520~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=32c7e76eb08000531c5d96f6b7fbe32de0a6f9449dea409f814f9b61c66b4d31",
+    "cookie": "__hdnea__=st=1795913136~exp=1795934736~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=5b882dd4670df8ce54b4e7286cccedd917188dbf1b0c2615de812ef07e45e6b2",
     "expire_time": null
   },
   {
@@ -11535,7 +11535,7 @@
     "key": null,
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_Select.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890921~exp=1795912521~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=f5a5d40cd04fba808505ba4ce2dc0d5ed84c7c2d71e4ed2ea0a6f73b58426c9c",
+    "cookie": "__hdnea__=st=1795913137~exp=1795934737~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=8764c629e4879f77ae2c299071d518ff3ae09fae2e036159d6eb718e908f57cd",
     "expire_time": null
   },
   {
@@ -12294,7 +12294,7 @@
     "key": null,
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/SonyTen4Kan.png",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd",
-    "cookie": "__hdnea__=st=1795890924~exp=1795912524~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=217463ae8e623d3a4b3e7726270313d50167a6cfd673d54c6e4751cd3fb29d70",
+    "cookie": "__hdnea__=st=1795913141~exp=1795934741~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=c61b67ec2b04579f94147f9fb406e239cf23a8327469c0c1f9ec8e079f5956f2",
     "expire_time": null
   },
   {
@@ -13882,13 +13882,24 @@
     "expire_time": null
   },
   {
+    "name": "ENG | Perth Scorchers Women Vs Brisbane Heat Women",
+    "id": "4250425",
+    "category": "LIVE SPORTS | STREAMX",
+    "keyId": null,
+    "key": null,
+    "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg",
+    "url": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+    "cookie": null,
+    "expire_time": null
+  },
+  {
     "name": "2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026",
     "id": "2nd-test---day-3---29-nov-2026--eng----india-tour-of-new-zealand-2026",
     "category": "LIVE SPORTS | STREAMX",
     "keyId": null,
     "key": null,
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
@@ -13898,8 +13909,8 @@
     "category": "LIVE SPORTS | STREAMX",
     "keyId": null,
     "key": null,
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
@@ -13909,8 +13920,8 @@
     "category": "LIVE SPORTS | STREAMX",
     "keyId": null,
     "key": null,
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
@@ -13920,8 +13931,8 @@
     "category": "LIVE SPORTS | STREAMX",
     "keyId": null,
     "key": null,
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
@@ -13931,52 +13942,41 @@
     "category": "LIVE SPORTS | STREAMX",
     "keyId": null,
     "key": null,
-    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg",
-    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "TCU vs. Mississippi State",
-    "id": "B0HSWM6QQS",
+    "name": "BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour",
+    "id": "bmw-australian-pga-championship---day-4---29-nov-2026--eng----dp-world-tour",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "96b08d24b0fa4b65fee721844ee216e0",
-    "key": "f22e996f6bd18b571e3f9d25167a0526",
-    "logo": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c38c452a-1698-4ed8-b605-f5a1f6da94d6/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-    "url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd",
+    "keyId": null,
+    "key": null,
+    "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795962888~acl=/*~id=26604052635725467697633494561261~hmac=1e2bbafb10098cd427adaa6904393f51c0533e0d5f02c7822d20fd7111c9ef1a",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "Friendship Four Championship",
-    "id": "B0HNPPGVPQ",
+    "name": "LIVE: BMW Australian PGA Championship Day 4",
+    "id": "B0HQCFL4P7",
+    "category": "LIVE SPORTS | STREAMX",
+    "keyId": "9590ea43d0f770c24205e23440d8af8c",
+    "key": "b127454380d8fffc3acd12575b2b4adb",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bac16860-9428-4be7-8ff3-84735dc309c5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
+    "cookie": null,
+    "expire_time": null
+  },
+  {
+    "name": "USHL Hockey: Youngstown Phantoms vs Dubuque Fighting Saints",
+    "id": "B0HNG6F2H1",
     "category": "LIVE SPORTS | STREAMX",
     "keyId": "b74568d74a6d7f5d2a07d903f820cdb1",
     "key": "ea92e2f4ec746aa5e64fd9c4fc6ed3e9",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.96fdd64e-bbce-452a-9a8c-ab12bef9c3bb/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxpg5rl6v6/out/v1/8f60215ae257441e8b1cbe44c31839b1/cenc.mpd",
-    "cookie": null,
-    "expire_time": null
-  },
-  {
-    "name": "Maryland vs. Towson",
-    "id": "B0HS4QNL1L",
-    "category": "LIVE SPORTS | STREAMX",
-    "keyId": "7b87c59bba50e62ca4fef8ba2f79b99a",
-    "key": "417b7577df2477d1842a4bb9eee852bc",
-    "logo": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b5997b17-e363-4800-8b96-c1bc7496185a/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-    "cookie": null,
-    "expire_time": null
-  },
-  {
-    "name": "Mexico vs. Haiti",
-    "id": "B0HRZWZMRG",
-    "category": "LIVE SPORTS | STREAMX",
-    "keyId": "d9623774ac5c8c351aafe97c5fe70267",
-    "key": "5164e6d05164a2d65fa8fcc962aa4861",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b49d93bb-8fa5-42e4-b082-4bbfb484faf5/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3dcf58cb-b376-490c-8576-b575903ecd93/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/n0gubjzzdn/out/v1/4a96409cca884f9780798b74a4a90017/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
@@ -13986,85 +13986,63 @@
     "category": "LIVE SPORTS | STREAMX",
     "keyId": "18ebe4e0e59f5ff07ed9879c4c0e0008",
     "key": "e172cb6887761bf883aa925e173e7b67",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5a89e94e-2991-4503-9c6b-3fc6334bcdc9/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5a89e94e-2991-4503-9c6b-3fc6334bcdc9/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "Agit Kabayel vs Nelson Hysa",
-    "id": "B0HPXF12YB",
+    "name": "NLL: Georgia Swarm vs Buffalo Bandits",
+    "id": "B0HS511S42",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "99f2d8b38451875101393cfda6cc5e77",
-    "key": "3d32bdfa5fe52cf74567eb20716b5a65",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d5df4c94-2b76-45c0-a1cc-2196ab24da48/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd",
+    "keyId": "7b87c59bba50e62ca4fef8ba2f79b99a",
+    "key": "417b7577df2477d1842a4bb9eee852bc",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.48e14949-a65c-4857-8103-6ce5fa76fd8f/2/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "Triton Poker Series Cyprus-$100K PLO Main Event",
-    "id": "B0HRTSR9XJ",
+    "name": "The Kage-Chapter 1",
+    "id": "B0HDW14H4M",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "0bd0136d2728be3d6506cfe054a3fd59",
-    "key": "27ae4995704be63440c0dcb001b2abbd",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.958ec415-2c23-45bd-b66e-90a1483f791d/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd",
+    "keyId": "5d6c647cd1b56550bd34349b68ec8c82",
+    "key": "09f952780ba5b30bc222439aaa3ac09b",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bcaa4da8-19f7-4e62-86b3-a7e09a7a2742/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "3C2A NorCal Championship: Butte College vs College of San Mateo",
-    "id": "B0HQQSQWTH",
+    "name": "Empire Strykers at San Diego Sockers",
+    "id": "B0HMCKB68F",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "6670dbc6eb97a1c7fc6395d952fb00b7",
-    "key": "72a3574c534811db5a4804695a184221",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.83f9b14e-544d-458f-8395-df184d1cbeaa/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nl9acyq8n3/out/v1/5dc4b6dd4c094ccb8c3c92e03e87cda7/cenc.mpd",
+    "keyId": "d6b2a631aa11e559d6afff25aceb1a92",
+    "key": "46850a955085e407041827e8fa127f20",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a6a1820e-6b46-4b86-bbd7-b23d7bb2ec6e/9/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
-    "id": "B0HMC669H2",
+    "name": "Brisbane Heat vs. Perth Scorchers",
+    "id": "B0HRKY9Q53",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "28fafa9deef54ae5492c4bacec4323e3",
-    "key": "34ccd3400fc55f457c135d10d1fa2124",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/11/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-    "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd",
+    "keyId": "290e09c837da78d5cd961978d390515c",
+    "key": "b748836c71e6a4ca68ef5b5652db6247",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.62ed7e28-158d-4cc5-ae10-2110dd499cf0/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
     "cookie": null,
     "expire_time": null
   },
   {
-    "name": "NE - 11/28/2026",
-    "id": "B0HRZ2T2MZ",
+    "name": "Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women",
+    "id": "B0HBMT8GPF",
     "category": "LIVE SPORTS | STREAMX",
-    "keyId": "6335da4b1ce142c1c6c1156b713e9dd9",
-    "key": "bd62fe6319a61a5a6f798213f1dda0b9",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1d5178ee-545d-4430-b85c-da7695cf59dc/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrgfarhfhm/out/v1/5bc621696020445591a65f408b0da0f9/cenc.mpd",
-    "cookie": null,
-    "expire_time": null
-  },
-  {
-    "name": "Season 2026",
-    "id": "B0GHPSQ921",
-    "category": "LIVE SPORTS | STREAMX",
-    "keyId": "dfa8e3854cb8ae706b7b28f22b16cbe2",
-    "key": "c8dad1be3999d0aee9bf702316a03f6b",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2e32f90d-6abb-4784-ac20-f0d9e0ad51fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ugvo0vho9p/out/v1/fc7d1d525ec34aa589a2f02f40c92791/cenc.mpd",
-    "cookie": null,
-    "expire_time": null
-  },
-  {
-    "name": "Doane University at McPherson College",
-    "id": "B0HMDXJY3H",
-    "category": "LIVE SPORTS | STREAMX",
-    "keyId": "6670dbc6eb97a1c7fc6395d952fb00b7",
-    "key": "72a3574c534811db5a4804695a184221",
-    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b051cf04-409e-4f50-b350-6c0abe9a5bcb/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-    "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd",
+    "keyId": "ed6cbc6d1dd568da22abe5ab4bb705b6",
+    "key": "9719c35de9d4de1ae60044ffc8e04b92",
+    "logo": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.af84cfba-2a7f-48e7-bd8e-d70515f26873/2/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpeg",
+    "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd",
     "cookie": null,
     "expire_time": null
   }
